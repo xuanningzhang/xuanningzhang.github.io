@@ -1,47 +1,48 @@
-const menuButton = document.querySelector(".menu-toggle");
-const navigation = document.querySelector(".site-nav");
-const navigationLinks = [...document.querySelectorAll(".nav-link[data-section]")];
+const sectionLinks = Array.from(document.querySelectorAll(".site-nav a[href^='#']"), (link) => ({
+  link,
+  section: document.getElementById(link.hash.slice(1)),
+}));
+const header = document.querySelector(".site-header");
+let currentLink;
+let framePending = false;
 
-function setMenu(open) {
-  menuButton.setAttribute("aria-expanded", String(open));
-  menuButton.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
-  navigation.classList.toggle("is-open", open);
-  document.body.classList.toggle("menu-open", open);
+function updateCurrentSection() {
+  framePending = false;
+  const headerHeight = header.offsetHeight;
+  const readingLine = headerHeight + Math.min(160, window.innerHeight * 0.18);
+  let current = sectionLinks[0];
+
+  for (const entry of sectionLinks) {
+    if (entry.section.getBoundingClientRect().top <= readingLine) current = entry;
+  }
+
+  if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1) {
+    // Short sections near the footer can share a scroll destination.
+    const target = sectionLinks.find(({ link }) => link.hash === window.location.hash);
+    if (target && target.section.getBoundingClientRect().top >= headerHeight - 1) {
+      current = target;
+    } else if (window.scrollY > 0) {
+      current = sectionLinks[sectionLinks.length - 1];
+    }
+  }
+
+  if (current.link !== currentLink) {
+    currentLink?.removeAttribute("aria-current");
+    current.link.setAttribute("aria-current", "location");
+    currentLink = current.link;
+  }
 }
 
-menuButton.addEventListener("click", () => {
-  setMenu(menuButton.getAttribute("aria-expanded") !== "true");
-});
+function scheduleUpdate() {
+  if (framePending) return;
+  framePending = true;
+  requestAnimationFrame(updateCurrentSection);
+}
 
-document.querySelectorAll(".site-nav a").forEach((link) => {
-  link.addEventListener("click", () => setMenu(false));
-});
-
-window.addEventListener("resize", () => {
-  if (window.innerWidth > 760) setMenu(false);
-});
-
-const visibleSections = [...document.querySelectorAll("main section[id]")];
-const sectionObserver = new IntersectionObserver(
-  (entries) => {
-    const visibleEntry = entries
-      .filter((entry) => entry.isIntersecting)
-      .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-
-    if (!visibleEntry) return;
-
-    const activeSection = visibleEntry.target.id === "education" ? "home" : visibleEntry.target.id;
-
-    navigationLinks.forEach((link) => {
-      link.classList.toggle("is-active", link.dataset.section === activeSection);
-    });
-  },
-  {
-    rootMargin: "-22% 0px -62% 0px",
-    threshold: [0.05, 0.2, 0.45],
-  },
-);
-
-visibleSections.forEach((section) => sectionObserver.observe(section));
-
+window.addEventListener("scroll", scheduleUpdate, { passive: true });
+window.addEventListener("resize", scheduleUpdate);
+window.addEventListener("hashchange", scheduleUpdate);
+window.addEventListener("pageshow", scheduleUpdate);
+new ResizeObserver(scheduleUpdate).observe(document.querySelector("main"));
 document.getElementById("copyright-year").textContent = new Date().getFullYear();
+scheduleUpdate();

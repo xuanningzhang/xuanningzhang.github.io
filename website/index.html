@@ -3,12 +3,12 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f8fafc">
+    <meta name="theme-color" content="#112b46">
 
     <title>Xuanning Zhang | Economics</title>
     <meta
       name="description"
-      content="Personal academic website of Xuanning Zhang, an incoming PhD student in Economics."
+      content="Xuanning Zhang, incoming PhD student in Economics at The Chinese University of Hong Kong, Shenzhen. Research in empirical industrial organization and applied microeconomics."
     >
     <link rel="canonical" href="https://xuanningzhang.github.io/">
 
@@ -17,34 +17,23 @@
     <meta property="og:title" content="Xuanning Zhang | Economics">
     <meta
       property="og:description"
-      content="Personal academic website of Xuanning Zhang, an incoming PhD student in Economics."
+      content="Xuanning Zhang, incoming PhD student in Economics at The Chinese University of Hong Kong, Shenzhen. Research in empirical industrial organization and applied microeconomics."
     >
     <meta property="og:url" content="https://xuanningzhang.github.io/">
     <meta property="og:image" content="https://xuanningzhang.github.io/assets/me.jpg">
+    <meta property="og:image:alt" content="Xuanning Zhang by a lake">
 
-    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
-    <link
-      rel="preload"
-      href="/assets/fonts/Inter.var.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    >
-    <link
-      rel="preload"
-      href="/assets/fonts/NotoSansSC-600-subset.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    >
-    <link rel="stylesheet" href="/styles.css">
-    <script src="/script.js" defer></script>
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Xuanning Zhang",
+        "alternateName": "张轩宁",
+        "image": "https://xuanningzhang.github.io/assets/me.jpg",
         "url": "https://xuanningzhang.github.io/",
         "jobTitle": "Incoming PhD Student in Economics",
         "affiliation": {
@@ -55,150 +44,148 @@
     </script>
   </head>
 
-  <body>
+  <body id="home">
     <a class="skip-link" href="#main-content">Skip to content</a>
 
     <header class="site-header">
-      <div class="nav-shell">
-        <a class="site-name" href="#home" aria-label="Xuanning Zhang, home">Xuanning Zhang</a>
-
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="site-navigation"
-          aria-label="Open navigation"
-        >
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-
-        <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
-          <a class="nav-link is-active" href="#home" data-section="home">Home</a>
-          <a class="nav-link" href="#research" data-section="research">Research</a>
-          <a class="nav-link" href="uploads/Xuanning_Zhang_CV.pdf" target="_blank" rel="noopener">CV</a>
+      <div class="shell masthead">
+        <a class="signature" href="#home" aria-label="Xuanning Zhang, home">
+          <span lang="zh-CN">张轩宁</span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#home">About</a>
+          <a href="#research">Research</a>
+          <a href="#education">Education</a>
+          <a href="uploads/Xuanning_Zhang_CV.pdf" target="_blank" rel="noopener" aria-label="CV (PDF)">
+            CV
+            <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg>
+          </a>
         </nav>
       </div>
     </header>
 
-    <main id="main-content">
-      <section class="hero" id="home" aria-labelledby="page-title">
-        <div class="hero-inner">
-          <div class="portrait-wrap">
-            <img
-              class="portrait"
-              src="/assets/me.jpg"
-              width="600"
-              height="600"
-              alt="Portrait of Xuanning Zhang"
-            >
-          </div>
-
-          <div class="hero-content">
-            <h1 id="page-title">
-              Xuanning Zhang <span class="chinese-name" lang="zh-CN">（张轩宁）</span>
-            </h1>
-            <p class="role">Incoming PhD Student in Economics</p>
-            <p class="institution">The Chinese University of Hong Kong, Shenzhen</p>
-            <p class="bio">
-              My current research interests lie in empirical industrial organization and applied microeconomics.
+    <main id="main-content" tabindex="-1">
+      <section class="profile" aria-labelledby="page-title">
+        <div class="shell profile-layout">
+          <h1 id="page-title">Xuanning Zhang</h1>
+          <img
+            class="portrait"
+            src="assets/me.jpg"
+            srcset="assets/me-640.jpg 640w, assets/me.jpg 1280w"
+            sizes="(max-width: 46rem) 90vw, (min-width: 75rem) 26rem, 35vw"
+            width="1280"
+            height="960"
+            fetchpriority="high"
+            alt="Xuanning Zhang beside a tree-lined lake"
+          >
+          <div class="intro">
+            <p>
+              I’m an incoming PhD student in Economics at The Chinese University of Hong Kong, Shenzhen.
             </p>
-
-            <div class="profile-links" aria-label="Contact and documents">
-              <a href="mailto:xuanning.zhang.econ@outlook.com">
-                <span>xuanning.zhang.econ@outlook.com</span>
-                <span aria-hidden="true">→</span>
+            <p>
+              My research interests are in empirical industrial&nbsp;organization and applied&nbsp;microeconomics.
+            </p>
+            <div class="contact">
+              <a class="cv-link" href="uploads/Xuanning_Zhang_CV.pdf" target="_blank" rel="noopener" aria-label="Curriculum vitae (PDF)">
+                Curriculum vitae
+                <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg>
               </a>
-              <a href="uploads/Xuanning_Zhang_CV.pdf" target="_blank" rel="noopener">
-                <span>CV</span>
-                <span aria-hidden="true">→</span>
+              <a class="email" href="mailto:xuanning.zhang.econ@outlook.com">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <rect x="2" y="4.5" width="20" height="15" rx="2"/>
+                  <path d="m3 6 9 7 9-7"/>
+                </svg>
+                <span>xuanning.zhang.econ@outlook.com</span>
               </a>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="academic-section" id="education" aria-labelledby="education-title">
-        <div class="section-inner">
-          <h2 id="education-title">Education</h2>
-
-          <div class="education-list">
-            <article class="education-item">
-              <div>
-                <h3>PhD in Economics</h3>
-                <p>The Chinese University of Hong Kong, Shenzhen</p>
-              </div>
-              <p class="education-date">2027–</p>
-            </article>
-
-            <article class="education-item">
-              <div>
-                <h3>Bachelor of Economics</h3>
-                <p>Central University of Finance and Economics</p>
-              </div>
-              <p class="education-date">2023–2027</p>
-            </article>
+      <section class="shell academic" id="research" aria-labelledby="research-title">
+        <h2 id="research-title">Research</h2>
+        <article class="paper">
+          <img class="engraving" src="assets/stallion.webp" alt="" width="900" height="600">
+          <div class="paper-body">
+            <h3>Demand for Rare Success: Salient Realizations and Latent Quality in the Stallion Market</h3>
+            <p class="byline">
+              <span>with <a href="https://senlu-econ.com/" target="_blank" rel="noopener">Sen Lu</a></span>
+              <span>Working paper, <time datetime="2026-05">May 2026</time></span>
+            </p>
+            <p class="finding">
+              A major win by a racehorse sharply increases demand for its sire among Japanese breeders.
+              Once we account for the sire’s underlying quality, the win adds little to our ability to predict
+              future winners.
+            </p>
+            <p class="presentation">
+              Presented at <a href="https://conf.xmu.edu.cn/2026/pdf/APIOCProgram.pdf#page=19" target="_blank" rel="noopener"
+                aria-label="APIOC 2026, conference program (PDF)">APIOC 2026</a>, Xiamen University
+            </p>
+            <div class="paper-links">
+              <a href="uploads/demand-for-rare-success.pdf" target="_blank" rel="noopener">
+                Paper (PDF)
+                <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg>
+              </a>
+              <details>
+                <summary>
+                  Abstract
+                  <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg>
+                </summary>
+                <div class="abstract-body">
+                  <p>
+                    In many markets, buyers choose among differentiated products whose value depends on latent,
+                    product-specific probabilities of rare post-purchase success. We study such demand in the Japanese
+                    thoroughbred stallion market, where breeders choose stallions before learning whether the resulting
+                    offspring will become elite racehorses. Using a 2004–2024 stallion-year panel and an IV
+                    pedigree-nested logit demand system, we distinguish latent quality—an empirical-Bayes,
+                    exposure-adjusted measure of a stallion’s ability to produce elite offspring—from recent
+                    graded-stakes victories by the stallion’s progeny, salient public realizations of rare success.
+                  </p>
+                  <p>
+                    These victories shift demand substantially, yet add little to forecasts of future elite output once
+                    latent quality is accounted for. For stallions at representative baseline shares, a recent G1
+                    victory raises the predicted share of matings by roughly 80 percent, a demand effect comparable to
+                    moving the stallion from the 25th to the 75th percentile of latent quality.
+                  </p>
+                  <p>
+                    An output-alignment exercise shows that, holding other breeders’ choices fixed,
+                    a representative breeder would obtain a
+                    higher predicted probability of elite offspring by relying more on latent quality and less on
+                    salient success signals. The same signals are reflected in posted stud fees and redirect demand
+                    across pedigree-structured substitutes. The findings highlight a demand channel in markets where
+                    rare-success probabilities are latent: salient public realizations can carry market value beyond
+                    their incremental forecasting content.
+                  </p>
+                </div>
+              </details>
+            </div>
           </div>
-        </div>
+        </article>
       </section>
 
-      <section class="academic-section" id="research" aria-labelledby="research-title">
-        <div class="section-inner">
-          <h2 id="research-title">Research</h2>
-
-          <div class="research-group">
-            <h3 class="research-group-title">Working Papers</h3>
-
-            <article class="research-item">
-              <h4>Demand for Rare Success: Salient Realizations and Latent Quality in the Stallion Market</h4>
-              <p class="research-meta">
-                <span class="coauthor">with <a href="https://senlu-econ.com/" target="_blank" rel="noopener">Sen Lu</a></span>
-              </p>
-
-              <div class="research-actions">
-                <details class="abstract">
-                  <summary>
-                    <span>Abstract</span>
-                    <span class="abstract-chevron" aria-hidden="true"></span>
-                  </summary>
-
-                  <div class="abstract-body">
-                    <p>
-                      In many markets, buyers choose among differentiated products whose value depends on latent,
-                      product-specific probabilities of rare post-purchase success. We study such demand in the Japanese
-                      thoroughbred stallion market, where breeders choose stallions before learning whether the resulting
-                      offspring will become elite racehorses. Using a 2004–2024 stallion-year panel and an IV
-                      pedigree-nested logit demand system, we distinguish latent quality—an empirical-Bayes,
-                      exposure-adjusted measure of a stallion’s ability to produce elite offspring—from recent
-                      graded-stakes victories by the stallion’s progeny, salient public realizations of rare success.
-                      These victories shift demand substantially, yet add little to forecasts of future elite output once
-                      latent quality is accounted for. For stallions at representative baseline shares, a recent G1
-                      victory raises the predicted share of matings by roughly 80 percent, a demand effect comparable to
-                      moving the stallion from the 25th to the 75th percentile of latent quality. An output-alignment
-                      exercise shows that, holding other breeders’ choices fixed, a representative breeder would obtain a
-                      higher predicted probability of elite offspring by relying more on latent quality and less on
-                      salient success signals. The same signals are reflected in posted stud fees and redirect demand
-                      across pedigree-structured substitutes. The findings highlight a demand channel in markets where
-                      rare-success probabilities are latent: salient public realizations can carry market value beyond
-                      their incremental forecasting content.
-                    </p>
-                  </div>
-                </details>
-
-                <a class="paper-link" href="uploads/demand-for-rare-success.pdf" target="_blank" rel="noopener">
-                  <span>Draft</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-            </article>
+      <section class="shell academic" id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <div class="degrees">
+          <div class="degree">
+            <h3>PhD in Economics</h3>
+            <p>The Chinese University of Hong Kong, Shenzhen</p>
+            <p class="date">Starting fall 2027</p>
+          </div>
+          <div class="degree">
+            <h3>Bachelor of Economics</h3>
+            <p>Central University of Finance and Economics</p>
+            <p class="date">2023–2027 (expected)</p>
           </div>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <p>© <span id="copyright-year">2026</span> Xuanning Zhang.</p>
+    <footer class="shell site-footer">
+      <p>© <span id="copyright-year">2026</span> Xuanning Zhang</p>
+      <a href="#home">
+        Back to top
+        <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16"><path d="M8 14V2M2.5 7.5 8 2l5.5 5.5"/></svg>
+      </a>
     </footer>
   </body>
 </html>
